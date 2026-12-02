@@ -1,3 +1,8 @@
+## Vídeo de demonstração
+
+https://github.com/user-attachments/assets/5993532b-0c6b-430e-92bf-541bfbfc468a
+
+
 # Controle de Atendimento: Laboratório de Análises Clínicas (Front End)
 
 Projeto final da disciplina **Front End** (UNINASSAU, 2026.2, Prof. João Ferreira).
